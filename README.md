@@ -1,12 +1,11 @@
 # Luke Moffat
 
-CS student at BYU-Idaho focused on building things that are actually useful. Interested in AI and what it makes possible for everyday software.
-
+CS student at BYU-Idaho focused on building things that are actually useful. Interested in AI and making everyday tools.
 ---
 
-**Currently working on:** My portfolio site and getting better at React + TypeScript
+**Currently working on:** Several mini projects to build my skills
 
-**Learning:** Python, LLM integrations, data structures
+**Learning:** Python, LLM integrations, data structures, and Typescript
 
 ---
 
